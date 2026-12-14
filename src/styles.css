@@ -448,68 +448,6 @@ a { color: inherit; }
 .file-list__title small { display: block; color: var(--muted); font-size: 14px; font-weight: 400; }
 .file-list__status { color: var(--muted); font-size: 14px; }
 
-/* Downloads: catalog cards */
-.catalog {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-  margin-top: 36px;
-}
-.catalog__card {
-  display: flex;
-  flex-direction: column;
-  height: 100%;
-  padding: 26px 26px 24px;
-  background: #fff;
-  border: 1px solid var(--line);
-  border-top: 4px solid var(--blue);
-  border-radius: 8px;
-  color: var(--ink);
-  text-decoration: none;
-  transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s;
-}
-.catalog__card:hover,
-.catalog__card:focus-visible {
-  transform: translateY(-3px);
-  border-color: var(--blue);
-  border-top-color: var(--orange);
-  box-shadow: 0 10px 24px rgb(15 44 74 / 0.12);
-}
-.catalog__index { color: var(--orange-ink); font-weight: 700; letter-spacing: 0.08em; }
-.catalog__title { margin-top: 4px; color: var(--navy); font-size: 21px; font-weight: 700; line-height: 1.4; }
-.catalog__points { display: grid; gap: 4px; margin-top: 14px; color: var(--muted); font-size: 15px; }
-.catalog__points span { position: relative; padding-left: 14px; }
-.catalog__points span::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0.7em;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--blue);
-}
-.catalog__cta {
-  align-self: flex-start;
-  margin-top: auto;
-  padding: 10px 22px;
-  border-radius: 999px;
-  background: var(--orange);
-  color: #1f1408;
-  font-weight: 700;
-  white-space: nowrap;
-  transition: background 0.15s;
-}
-.catalog__points + .catalog__cta { margin-top: 22px; }
-.catalog__card:hover .catalog__cta,
-.catalog__card:focus-visible .catalog__cta { background: #f5a968; }
-.catalog__cta span { display: inline-block; transition: transform 0.15s; }
-.catalog__card:hover .catalog__cta span { transform: translateX(4px); }
-@media (prefers-reduced-motion: reduce) {
-  .catalog__card, .catalog__cta span { transition: none; }
-  .catalog__card:hover, .catalog__card:focus-visible { transform: none; }
-}
-
 /* Downloads: monitoring architecture */
 .arch { display: grid; gap: 20px; margin-top: 36px; }
 .arch__row {
@@ -596,12 +534,6 @@ a { color: inherit; }
 .ai-pred__shot figcaption { margin-top: 12px; color: var(--muted); font-size: 14px; }
 @media (max-width: 960px) {
   .ai-pred { grid-template-columns: 1fr; gap: 32px; }
-}
-@media (max-width: 860px) {
-  .catalog { grid-template-columns: repeat(2, 1fr); }
-}
-@media (max-width: 560px) {
-  .catalog { grid-template-columns: 1fr; }
 }
 
 /* Contact: full-bleed brand-styled map, pin + card anchored to the office */

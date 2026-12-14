@@ -27,28 +27,8 @@ page_path: downloads/
   </div>
 </section>
 
-<section class="section section--tint" id="catalog">
-  <div class="wrap">
-    <h2>{{ d.catalog_title }}</h2>
-    <p class="lead">{{ d.catalog_text }}</p>
-    <ul class="catalog">
-      {%- for item in t.business.items %}
-      <li>
-        <a class="catalog__card" href="{{ lang.prefix }}business/{{ item.id | replace('_', '-') }}/">
-          <span class="catalog__index">{{ "0" + loop.index }}</span>
-          <span class="catalog__title">{{ item.title }}</span>
-          <span class="catalog__points">
-            {%- for p in item.points %}{% if loop.index <= 3 %}<span>{{ p }}</span>{% endif %}{% endfor -%}
-          </span>
-          <span class="catalog__cta">{{ d.catalog_cta }}<span aria-hidden="true"> →</span></span>
-        </a>
-      </li>
-      {%- endfor %}
-    </ul>
-  </div>
-</section>
 
-<section class="section" id="monitoring">
+<section class="section section--tint" id="monitoring">
   <div class="wrap">
     <h2>{{ d.monitoring_title }}</h2>
     <p class="lead">{{ d.monitoring_text }}</p>
@@ -76,7 +56,7 @@ page_path: downloads/
   </div>
 </section>
 
-<section class="section section--tint" id="ai-prediction">
+<section class="section" id="ai-prediction">
   <div class="wrap">
     <div class="ai-pred">
       <div class="ai-pred__text">
@@ -94,7 +74,7 @@ page_path: downloads/
   </div>
 </section>
 
-<section class="section">
+<section class="section section--tint">
   <div class="wrap">
     <h2>{{ d.brands_title }}</h2>
     <p class="lead">{{ d.brands_text }}</p>

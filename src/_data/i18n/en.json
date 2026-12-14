@@ -835,8 +835,8 @@
   },
   "downloads": {
     "title": "Downloads",
-    "description": "View the D-SENG Technology company profile, catalogs for each business area, the smart monitoring system architecture and AI prediction, plus links to product information from our partner and distributed brands.",
-    "lead": "The company profile and business catalogs can be viewed online. For the latest catalogs from our partner and distributed brands, please visit the manufacturers' websites.",
+    "description": "View the D-SENG Technology company profile, the smart monitoring system architecture and AI prediction, plus links to product information from our partner and distributed brands.",
+    "lead": "The company profile can be viewed online or printed directly. For the latest catalogs from our partner and distributed brands, please visit the manufacturers' websites.",
     "company_title": "Company Information",
     "files": [
       {
@@ -846,9 +846,6 @@
         "note": "View online; print or save as PDF"
       }
     ],
-    "catalog_title": "Online Catalogs",
-    "catalog_text": "Services and specifications for our six business areas. Open any card to see the full catalog.",
-    "catalog_cta": "View catalog",
     "monitoring_title": "Smart Monitoring System",
     "monitoring_text": "Sensor transmitters come in a high-end Wi-Fi type and a standard LoRa type. Both can be used on the same site, and all data goes to the same on-site host for analysis before being passed to the plant's monitoring system.",
     "arch_aria": "Smart monitoring system architecture: Wi-Fi and LoRa transmission paths",
