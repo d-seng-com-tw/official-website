@@ -835,8 +835,8 @@
   },
   "downloads": {
     "title": "Downloads",
-    "description": "View the D-SENG Technology company profile and find links to product information from our partner and distributed brands.",
-    "lead": "The company profile can be viewed online or printed directly. For the latest catalogs from our partner and distributed brands, please visit the manufacturers' websites.",
+    "description": "View the D-SENG Technology company profile, catalogs for each business area, the smart monitoring system architecture and AI prediction, plus links to product information from our partner and distributed brands.",
+    "lead": "The company profile and business catalogs can be viewed online. For the latest catalogs from our partner and distributed brands, please visit the manufacturers' websites.",
     "company_title": "Company Information",
     "files": [
       {
@@ -846,6 +846,93 @@
         "note": "View online; print or save as PDF"
       }
     ],
+    "catalog_title": "Online Catalogs",
+    "catalog_text": "Services and specifications for our six business areas. Open any card to see the full catalog.",
+    "catalog_cta": "View catalog",
+    "monitoring_title": "Smart Monitoring System",
+    "monitoring_text": "Sensor transmitters come in a high-end Wi-Fi type and a standard LoRa type. Both can be used on the same site, and all data goes to the same on-site host for analysis before being passed to the plant's monitoring system.",
+    "arch_aria": "Smart monitoring system architecture: Wi-Fi and LoRa transmission paths",
+    "arch_rows": [
+      {
+        "label": "Wi-Fi high-end",
+        "note": "Uploads the full spectrum and waveform each time; suited to critical fans",
+        "steps": [
+          {
+            "node": "D-SENG sensor transmitter",
+            "sub": "3-axis vibration + temperature"
+          },
+          {
+            "link": "Wi-Fi 2.4 GHz",
+            "sub": ""
+          },
+          {
+            "node": "Dedicated access point",
+            "sub": ""
+          },
+          {
+            "link": "Direct cable",
+            "sub": "Bypasses plant network"
+          },
+          {
+            "node": "On-site host",
+            "sub": "AI analysis"
+          },
+          {
+            "link": "OPC UA / Modbus",
+            "sub": ""
+          },
+          {
+            "node": "SCADA",
+            "sub": "Plant monitoring system"
+          }
+        ]
+      },
+      {
+        "label": "LoRa standard",
+        "note": "Uploads overall vibration and temperature; battery powered, no wiring; suited to full coverage",
+        "steps": [
+          {
+            "node": "D-SENG sensor transmitter",
+            "sub": "3-axis vibration + temperature"
+          },
+          {
+            "link": "LoRa 920–925 MHz",
+            "sub": ""
+          },
+          {
+            "node": "LoRa gateway",
+            "sub": ""
+          },
+          {
+            "link": "Direct cable",
+            "sub": "Bypasses plant network"
+          },
+          {
+            "node": "On-site host",
+            "sub": "AI analysis"
+          },
+          {
+            "link": "OPC UA / Modbus",
+            "sub": ""
+          },
+          {
+            "node": "SCADA",
+            "sub": "Plant monitoring system"
+          }
+        ]
+      }
+    ],
+    "arch_note": "Architecture shown for illustration only. Actual configuration is planned after a site survey and signal measurement.",
+    "monitoring_more": "About the AI monitoring system",
+    "ai_title": "AI Prediction",
+    "ai_text": "Using each fan's vibration and temperature data, the system estimates the probability of common faults, so facility staff know where to look first.",
+    "ai_points": [
+      "Covers 16 fault types, including bearings, impeller, coupling, looseness and electrical issues",
+      "View alongside spectrum, expert diagnosis and trend analysis on one platform",
+      "Maintenance records feed back into the system for more accurate analysis next time"
+    ],
+    "ai_img_alt": "AI fault probability screen: fan fault analysis listing the probability of each fault type",
+    "ai_caption": "AI fault probability prediction screen (illustrative)",
     "brands_title": "Partner and Distributed Brand Information",
     "brands_text": "The links below open the manufacturers' official websites; their latest versions take precedence."
   },

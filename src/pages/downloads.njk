@@ -3,13 +3,14 @@ page_key: downloads
 page_path: downloads/
 ---
 {%- set t = i18n[lang.code] -%}
+{%- set d = t.downloads -%}
 {% include "page-head.njk" %}
 
 <section class="section">
   <div class="wrap">
-    <h2>{{ t.downloads.company_title }}</h2>
+    <h2>{{ d.company_title }}</h2>
     <ul class="file-list">
-      {%- for f in t.downloads.files %}
+      {%- for f in d.files %}
       <li>
         <span class="file-list__type">{{ f.format }}</span>
         <span class="file-list__title">{{ f.title }}{% if f.note %}<small>{{ f.note }}</small>{% endif %}</span>
@@ -26,10 +27,77 @@ page_path: downloads/
   </div>
 </section>
 
-<section class="section section--tint">
+<section class="section section--tint" id="catalog">
   <div class="wrap">
-    <h2>{{ t.downloads.brands_title }}</h2>
-    <p class="lead">{{ t.downloads.brands_text }}</p>
+    <h2>{{ d.catalog_title }}</h2>
+    <p class="lead">{{ d.catalog_text }}</p>
+    <ul class="catalog">
+      {%- for item in t.business.items %}
+      <li>
+        <a class="catalog__card" href="{{ lang.prefix }}business/{{ item.id | replace('_', '-') }}/">
+          <span class="catalog__index">{{ "0" + loop.index }}</span>
+          <span class="catalog__title">{{ item.title }}</span>
+          <span class="catalog__points">
+            {%- for p in item.points %}{% if loop.index <= 3 %}<span>{{ p }}</span>{% endif %}{% endfor -%}
+          </span>
+          <span class="catalog__cta">{{ d.catalog_cta }}<span aria-hidden="true"> →</span></span>
+        </a>
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="monitoring">
+  <div class="wrap">
+    <h2>{{ d.monitoring_title }}</h2>
+    <p class="lead">{{ d.monitoring_text }}</p>
+    <div class="arch" role="group" aria-label="{{ d.arch_aria }}">
+      {%- for row in d.arch_rows %}
+      <div class="arch__row">
+        <div class="arch__label">
+          <strong>{{ row.label }}</strong>
+          <span>{{ row.note }}</span>
+        </div>
+        <ol class="arch__chain">
+          {%- for s in row.steps %}
+          {%- if s.link %}
+          <li class="arch__link"><span>{{ s.link }}</span>{% if s.sub %}<small>{{ s.sub }}</small>{% endif %}</li>
+          {%- else %}
+          <li class="arch__node"><strong>{{ s.node }}</strong>{% if s.sub %}<small>{{ s.sub }}</small>{% endif %}</li>
+          {%- endif %}
+          {%- endfor %}
+        </ol>
+      </div>
+      {%- endfor %}
+    </div>
+    <p class="small-note">{{ d.arch_note }}</p>
+    <p class="more"><a href="{{ lang.prefix }}business/ai-monitoring/">{{ d.monitoring_more }} →</a></p>
+  </div>
+</section>
+
+<section class="section section--tint" id="ai-prediction">
+  <div class="wrap">
+    <div class="ai-pred">
+      <div class="ai-pred__text">
+        <h2>{{ d.ai_title }}</h2>
+        <p class="lead">{{ d.ai_text }}</p>
+        <ul class="ai-pred__points">
+          {%- for p in d.ai_points %}<li>{{ p }}</li>{% endfor %}
+        </ul>
+      </div>
+      <figure class="ai-pred__shot">
+        <img src="/assets/downloads/ai-prediction.png" width="1804" height="816" alt="{{ d.ai_img_alt }}" loading="lazy" decoding="async">
+        <figcaption>{{ d.ai_caption }}</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>{{ d.brands_title }}</h2>
+    <p class="lead">{{ d.brands_text }}</p>
     <ul class="file-list">
       {%- for b in t.business.brand_links %}
       <li>
