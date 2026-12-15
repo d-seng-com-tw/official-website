@@ -202,6 +202,31 @@
   <main id="main">
     {{ content | safe }}
   </main>
+  <script>
+  (() => {
+    /* Org chart: on wide screens, shrink a chart that is wider than the page
+       (e.g. Japanese) so it fits without scrolling sideways. Print has its own zoom. */
+    const trees = document.querySelectorAll(".tree");
+    if (!trees.length) return;
+    const fit = (tree) => {
+      const ul = tree.firstElementChild;
+      ul.style.removeProperty("--tree-fit");
+      const f = tree.clientWidth / ul.scrollWidth;
+      if (f < 1) ul.style.setProperty("--tree-fit", String(Math.floor(f * 1000) / 1000));
+    };
+    const widths = new WeakMap();
+    const ro = new ResizeObserver((entries) => {
+      for (const e of entries) {
+        const w = e.target.clientWidth;
+        if (widths.get(e.target) === w) continue;
+        widths.set(e.target, w);
+        fit(e.target);
+      }
+    });
+    trees.forEach((tree) => ro.observe(tree));
+    document.fonts.ready.then(() => trees.forEach(fit));
+  })();
+  </script>
 
   <footer class="site-footer">
     <div class="wrap site-footer__grid">

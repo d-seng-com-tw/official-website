@@ -671,6 +671,8 @@ a { color: inherit; }
      being cut off on both sides (plain centering pushes the left edge off-screen) */
   .tree { overflow-x: auto; padding-bottom: 6px; }
   .tree ul { justify-content: safe center; }
+  /* A chart still wider than the page is scaled down to fit (factor set by the script in base.njk) */
+  .tree > ul { zoom: var(--tree-fit, 1); }
   /* English labels run long: let them wrap so the boxes can narrow to fit the page */
   .lang-en .tree .node:not(.node--top) { white-space: normal; overflow-wrap: normal; word-break: normal; }
 }
