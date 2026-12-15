@@ -955,15 +955,15 @@
         "steps": [
           {
             "pic": "sensor-lora",
-            "node": "D-SENG sensor transmitter",
-            "sub": "LoRa standard"
+            "node": "LoRa sensor",
+            "sub": ""
           },
           {
             "link": "LoRa 920–925 MHz",
             "sub": ""
           },
           {
-            "node": "Gateway receiver / transmitter",
+            "node": "LoRa gateway receiver / transmitter",
             "sub": ""
           },
           {
@@ -973,6 +973,14 @@
           {
             "pic": "server",
             "node": "Server",
+            "sub": ""
+          },
+          {
+            "link": "Network cable",
+            "sub": ""
+          },
+          {
+            "node": "Gateway receiver / transmitter",
             "sub": ""
           },
           {

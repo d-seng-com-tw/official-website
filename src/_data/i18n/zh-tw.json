@@ -955,15 +955,15 @@
         "steps": [
           {
             "pic": "sensor-lora",
-            "node": "智聖感測傳送器",
-            "sub": "LoRa 標準型"
+            "node": "LoRa 感測器",
+            "sub": ""
           },
           {
             "link": "LoRa 920–925 MHz",
             "sub": ""
           },
           {
-            "node": "閘道接收傳送處理器",
+            "node": "LoRa 閘道接收傳送處理器",
             "sub": ""
           },
           {
@@ -973,6 +973,14 @@
           {
             "pic": "server",
             "node": "伺服器",
+            "sub": ""
+          },
+          {
+            "link": "網路線",
+            "sub": ""
+          },
+          {
+            "node": "閘道接收傳送處理器",
             "sub": ""
           },
           {

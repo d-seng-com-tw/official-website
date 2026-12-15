@@ -70,7 +70,7 @@
       </ol>
     </div>
     <figure class="pf-ai__shot">
-      <img class="pf-ai__img" src="/assets/downloads/ai-prediction.png" width="1804" height="816" alt="{{ pred.img_alt }}" loading="lazy" decoding="async">
+      <img class="pf-ai__img" src="/assets/downloads/ai-prediction{{ '' if lang.code == 'zh-tw' else '-' ~ lang.code }}.png" width="1804" height="816" alt="{{ pred.img_alt }}" loading="lazy" decoding="async">
       <figcaption>{{ pred.caption }}</figcaption>
     </figure>
   </div>
