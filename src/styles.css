@@ -699,6 +699,15 @@ a { color: inherit; }
 .node--partner { background: #fbeee0; border-color: var(--orange-ink); }
 .node--partner-unit { background: #fef8f1; border-color: #e0bd97; }
 
+@media screen and (min-width: 1241px) {
+  /* If the tree is still wider than the page, it scrolls sideways instead of
+     being cut off on both sides (plain centering pushes the left edge off-screen) */
+  .tree { overflow-x: auto; padding-bottom: 6px; }
+  .tree ul { justify-content: safe center; }
+  /* English labels run long: let them wrap so the boxes can narrow to fit the page */
+  .lang-en .tree .node:not(.node--top) { white-space: normal; overflow-wrap: normal; word-break: normal; }
+}
+
 @media screen and (max-width: 1240px) {
   /* Below this width the tree no longer fits: it becomes an indented list */
   .tree ul { display: block; }
