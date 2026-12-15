@@ -979,6 +979,13 @@
       "View alongside spectrum, expert diagnosis and trend analysis on one platform",
       "Maintenance records feed back into the system for more accurate analysis next time"
     ],
+    "ai_read_title": "How to read this screen",
+    "ai_read": [
+      "Each row is a common fault. The percentage on the right is the system's estimated probability, and a longer bar means more likely.",
+      "Each fault is estimated on its own, so the percentages do not add up to 100%.",
+      "In this example, bearing abnormality (18%), electrical issues (17%) and coupling angular misalignment (16%) are highest, so bearings, electrical and coupling alignment are checked first.",
+      "The probabilities set the order of inspection. Actual conditions are confirmed by on-site testing and expert diagnosis."
+    ],
     "ai_img_alt": "AI fault probability screen: fan fault analysis listing the probability of each fault type",
     "ai_caption": "AI fault probability prediction screen (illustrative)",
     "brands_title": "Partner and Distributed Brand Information",

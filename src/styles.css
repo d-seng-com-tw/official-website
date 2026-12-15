@@ -523,6 +523,8 @@ a { color: inherit; }
 .ai-pred__points { margin-top: 24px; display: grid; gap: 10px; }
 .ai-pred__points li { position: relative; padding-left: 26px; }
 .ai-pred__points li::before { content: "✓"; position: absolute; left: 0; color: var(--blue); font-weight: 700; }
+.ai-pred__read-title { margin-top: 32px; font-size: 18px; color: var(--navy); }
+.ai-pred__read { margin-top: 12px; padding: 16px 20px 16px 40px; border-left: 4px solid var(--orange); background: var(--tint); border-radius: 0 8px 8px 0; display: grid; gap: 8px; font-size: 15px; line-height: 1.7; color: var(--ink); }
 .ai-pred__shot { margin: 0; }
 .ai-pred__shot img {
   width: 100%;

@@ -65,6 +65,10 @@ page_path: downloads/
         <ul class="ai-pred__points">
           {%- for p in d.ai_points %}<li>{{ p }}</li>{% endfor %}
         </ul>
+        <h3 class="ai-pred__read-title">{{ d.ai_read_title }}</h3>
+        <ol class="ai-pred__read">
+          {%- for r in d.ai_read %}<li>{{ r }}</li>{% endfor %}
+        </ol>
       </div>
       <figure class="ai-pred__shot">
         <img src="/assets/downloads/ai-prediction.png" width="1804" height="816" alt="{{ d.ai_img_alt }}" loading="lazy" decoding="async">
