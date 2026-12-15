@@ -327,7 +327,7 @@
   .pf-org .node { white-space: normal; width: max-content; min-width: 0; max-width: 132px; word-break: normal; overflow-wrap: normal; line-break: strict; }
   /* English and Japanese labels run longer: smaller chart, wider boxes so short words stay whole */
   .lang-ja .pf-org .tree { zoom: .45; }
-  .lang-ja .pf-org .node { max-width: 168px; }
+  .lang-ja .pf-org .node { max-width: 168px; word-break: auto-phrase; }
   /* English has spaces to wrap at, so narrow boxes keep the chart inside A4 without splitting words */
   .lang-en .pf-org .tree { zoom: .5; }
   .lang-en .pf-org .node { width: auto; max-width: 150px; }
@@ -408,7 +408,7 @@
   .pf-ai__arch .arch-path { margin-top: 3mm; gap: 2mm; }
   .pf-ai__arch .arch-path__row { grid-template-columns: 10mm minmax(0, 1fr) 15mm; gap: 2mm; padding: 2.5mm 3mm; border-radius: 2mm; break-inside: avoid; }
   .pf-ai__arch .arch-path__tag { font-size: 9pt; }
-  .pf-ai__arch .arch-path__pic { width: 15mm; }
+  .pf-ai__arch .arch-path__pic { width: 17mm; }
   .pf-ai__arch .arch-path__pic img { height: 9mm; margin-bottom: 1mm; }
   .pf-ai__arch .arch-path__box { max-width: 22mm; padding: 1.2mm 1.5mm; border-width: 1px; border-radius: 1.2mm; }
   .pf-ai__arch .arch-path__box strong, .pf-ai__arch .arch-path__pic strong { font-size: 7pt; }

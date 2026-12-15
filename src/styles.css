@@ -22,7 +22,9 @@ body {
 }
 .lang-zh-cn { font-family: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif; }
 .lang-ja { font-family: 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif; }
-.lang-ja :is(h1, h2, h3, .hero__lead) { word-break: auto-phrase; }
+.lang-ja { word-break: auto-phrase; line-break: strict; overflow-wrap: break-word; }
+.lang-ja :is(h1, h2, h3, h4, p, li, dd, dt, figcaption, td, th, small, strong, label) { text-wrap: pretty; }
+.lang-ja .tree .node { overflow-wrap: anywhere; }
 .lang-en { font-family: 'Noto Sans', 'Helvetica Neue', Arial, sans-serif; line-height: 1.65; }
 h1, h2, h3, p, ul, ol, dl, dd { margin: 0; padding: 0; }
 ul { list-style: none; }

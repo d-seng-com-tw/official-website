@@ -909,7 +909,7 @@
         "steps": [
           {
             "pic": "sensor-wifi",
-            "node": "智聖センサー送信機",
+            "node": "智聖 センサー送信機",
             "sub": "Wi-Fi ハイエンド型"
           },
           {
