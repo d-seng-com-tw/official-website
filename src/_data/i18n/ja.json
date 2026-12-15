@@ -440,6 +440,57 @@
           "コンプレッサー室のレイアウト計画",
           "定期保守と純正部品のサポート"
         ],
+        "record": {
+          "title": "Ingersoll Rand オイルフリーエアコンプレッサー 納入実績",
+          "subtitle": "OIL FREE COMPRESSORS",
+          "aria": "Ingersoll Rand オイルフリーエアコンプレッサー納入実績：顧客・工場別の納入台数",
+          "col_customer": "顧客／工場",
+          "col_qty": "台数",
+          "col_unit": "単位",
+          "unit": "台",
+          "rows": [
+            {
+              "name": "Micron シンガポール工場",
+              "qty": 48
+            },
+            {
+              "name": "TSMC 台湾地区",
+              "qty": 306
+            },
+            {
+              "name": "PSMC",
+              "qty": 24
+            },
+            {
+              "name": "UMC",
+              "qty": 32
+            },
+            {
+              "name": "Ardentec",
+              "qty": 22
+            },
+            {
+              "name": "VisEra",
+              "qty": 8
+            },
+            {
+              "name": "Macronix",
+              "qty": 11
+            },
+            {
+              "name": "Winstek",
+              "qty": 13
+            },
+            {
+              "name": "長春グループ",
+              "qty": 78
+            }
+          ],
+          "others_label": "その他の納入実績",
+          "others": "ProLogium、能源、三元能源、佳能、AUO、英特盛、正達、Himax、誠美 など",
+          "total_label": "納入実績合計",
+          "total": 542
+        },
         "brands": [
           "インガソール・ランド（Ingersoll Rand）"
         ],

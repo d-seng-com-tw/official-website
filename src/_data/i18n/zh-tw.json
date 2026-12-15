@@ -440,6 +440,57 @@
           "空壓機房配置規劃",
           "定期保養與原廠零件支援"
         ],
+        "record": {
+          "title": "Ingersoll Rand 無油空壓機 實績表",
+          "subtitle": "OIL FREE COMPRESSORS",
+          "aria": "Ingersoll Rand 無油空壓機實績：各客戶與廠區的安裝台數",
+          "col_customer": "客戶／廠區",
+          "col_qty": "數量",
+          "col_unit": "單位",
+          "unit": "台",
+          "rows": [
+            {
+              "name": "美光 新加坡廠區",
+              "qty": 48
+            },
+            {
+              "name": "台積電 台灣地區",
+              "qty": 306
+            },
+            {
+              "name": "力積電",
+              "qty": 24
+            },
+            {
+              "name": "UMC",
+              "qty": 32
+            },
+            {
+              "name": "欣銓",
+              "qty": 22
+            },
+            {
+              "name": "采鈺",
+              "qty": 8
+            },
+            {
+              "name": "旺宏",
+              "qty": 11
+            },
+            {
+              "name": "台星科",
+              "qty": 13
+            },
+            {
+              "name": "長春集團",
+              "qty": 78
+            }
+          ],
+          "others_label": "其他實績客戶",
+          "others": "輝能、能源、三元能源、佳能、友達、英特盛、正達、奇景、誠美等等",
+          "total_label": "實績合計",
+          "total": 542
+        },
         "brands": [
           "英格索蘭 Ingersoll Rand"
         ],

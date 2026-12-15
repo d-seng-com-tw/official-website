@@ -440,6 +440,57 @@
           "Compressor room layout planning",
           "Regular maintenance and genuine parts support"
         ],
+        "record": {
+          "title": "Ingersoll Rand Oil-Free Air Compressor Track Record",
+          "subtitle": "OIL FREE COMPRESSORS",
+          "aria": "Ingersoll Rand oil-free air compressor track record: units installed by customer and site",
+          "col_customer": "Customer / Site",
+          "col_qty": "Quantity",
+          "col_unit": "Unit",
+          "unit": "units",
+          "rows": [
+            {
+              "name": "Micron, Singapore fabs",
+              "qty": 48
+            },
+            {
+              "name": "TSMC, Taiwan fabs",
+              "qty": 306
+            },
+            {
+              "name": "PSMC",
+              "qty": 24
+            },
+            {
+              "name": "UMC",
+              "qty": 32
+            },
+            {
+              "name": "Ardentec",
+              "qty": 22
+            },
+            {
+              "name": "VisEra",
+              "qty": 8
+            },
+            {
+              "name": "Macronix",
+              "qty": 11
+            },
+            {
+              "name": "Winstek",
+              "qty": 13
+            },
+            {
+              "name": "Chang Chun Group",
+              "qty": 78
+            }
+          ],
+          "others_label": "Other customers",
+          "others": "ProLogium, 能源, 三元能源, 佳能, AUO, 英特盛, 正達, Himax, 誠美 and more",
+          "total_label": "Total installed",
+          "total": 542
+        },
         "brands": [
           "Ingersoll Rand"
         ],
