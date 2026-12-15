@@ -487,6 +487,7 @@ a { color: inherit; }
 @media screen and (min-width: 981px) {
   .arch-path__box { max-width: 136px; }
   .arch-path__arrow { min-width: 84px; }
+  .lang-ja .arch-path__box { max-width: 166px; }
 }
 .arch-path__end { margin: 0; text-align: right; color: var(--blue); font-size: 13px; font-weight: 700; line-height: 1.4; }
 .arch-path__end b { display: block; font-size: 15px; }

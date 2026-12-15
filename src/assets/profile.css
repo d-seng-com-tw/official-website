@@ -418,6 +418,14 @@
   .pf-ai__arch .arch-path__arrow::before { right: 0; border-width: 2.5px 0 2.5px 4px; }
   .pf-ai__arch .arch-path__end { font-size: 6.5pt; }
   .pf-ai__arch .arch-path__end b { font-size: 8pt; }
+  .lang-ja .pf-ai__arch .arch-path__row { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "tag end" "seq seq"; row-gap: 1.5mm; align-items: center; }
+  .lang-ja .pf-ai__arch .arch-path__tag { grid-area: tag; }
+  .lang-ja .pf-ai__arch .arch-path__end { grid-area: end; display: flex; gap: 2mm; align-items: baseline; white-space: nowrap; }
+  .lang-ja .pf-ai__arch .arch-path__seq { grid-area: seq; }
+  .lang-ja .pf-ai__arch .arch-path__pic { width: 19mm; }
+  .lang-ja .pf-ai__arch .arch-path__box { max-width: 26mm; }
+  .lang-ja .pf-ai__arch .arch-path__arrow { min-width: 11mm; }
+  .lang-ja .pf-ai__arch .arch-path__arrow:has(small) { min-width: 15mm; }
   .pf-ai__small { font-size: 7.5pt; margin-top: 2mm; }
   .pf-ai__checks { gap: 1.5mm; margin-top: 3mm; }
   .pf-ai__checks li, .pf-ai__read { font-size: 8.8pt; line-height: 1.5; }
