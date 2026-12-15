@@ -314,7 +314,7 @@
             "text": "Four layers: sensing, transmission, platform, and alerts. Data is stored on an on-site server by default.",
             "list": [
               "Sensing: 3 measurement points per fan, measuring triaxial vibration and temperature",
-              "Transmission: dedicated Wi-Fi access points, bypassing the plant network",
+              "Transmission: dedicated Wi-Fi access points or LoRa gateways, bypassing the plant network",
               "Platform: on-site server calculates trends and spectra and interprets anomalies",
               "Alerts: automatic push notifications and maintenance work orders",
               "Cloud and remote diagnostics are optional, with outbound-only server connections"
@@ -926,6 +926,14 @@
             "sub": "AI analysis"
           },
           {
+            "link": "Ethernet",
+            "sub": ""
+          },
+          {
+            "node": "Protocol gateway",
+            "sub": ""
+          },
+          {
             "link": "OPC UA / Modbus",
             "sub": ""
           },
@@ -958,6 +966,14 @@
           {
             "node": "On-site host",
             "sub": "AI analysis"
+          },
+          {
+            "link": "Ethernet",
+            "sub": ""
+          },
+          {
+            "node": "Protocol gateway",
+            "sub": ""
           },
           {
             "link": "OPC UA / Modbus",
