@@ -32,25 +32,8 @@ page_path: downloads/
   <div class="wrap">
     <h2>{{ d.monitoring_title }}</h2>
     <p class="lead">{{ d.monitoring_text }}</p>
-    <div class="arch" role="group" aria-label="{{ d.arch_aria }}">
-      {%- for row in d.arch_rows %}
-      <div class="arch__row">
-        <div class="arch__label">
-          <strong>{{ row.label }}</strong>
-          <span>{{ row.note }}</span>
-        </div>
-        <ol class="arch__chain">
-          {%- for s in row.steps %}
-          {%- if s.link %}
-          <li class="arch__link"><span>{{ s.link }}</span>{% if s.sub %}<small>{{ s.sub }}</small>{% endif %}</li>
-          {%- else %}
-          <li class="arch__node"><strong>{{ s.node }}</strong>{% if s.sub %}<small>{{ s.sub }}</small>{% endif %}</li>
-          {%- endif %}
-          {%- endfor %}
-        </ol>
-      </div>
-      {%- endfor %}
-    </div>
+    {%- set dl = d %}
+    {% include "arch-path.njk" %}
     <p class="small-note">{{ d.arch_note }}</p>
     <p class="more"><a href="{{ lang.prefix }}business/ai-monitoring/">{{ d.monitoring_more }} →</a></p>
   </div>

@@ -902,61 +902,68 @@
     "arch_aria": "Smart monitoring system architecture: Wi-Fi and LoRa transmission paths",
     "arch_rows": [
       {
+        "tag": "Wi-Fi",
         "label": "Wi-Fi high-end",
-        "note": "Uploads the full spectrum and waveform each time; suited to critical fans",
+        "end_label": "Transmission module",
+        "end_value": "1 : 120",
         "steps": [
           {
+            "pic": "sensor-wifi",
             "node": "D-SENG sensor transmitter",
-            "sub": "3-axis vibration + temperature"
+            "sub": "Wi-Fi high-end"
           },
           {
             "link": "Wi-Fi 2.4 GHz",
             "sub": ""
           },
           {
-            "node": "Dedicated access point",
-            "sub": ""
+            "node": "Access point (AP)",
+            "sub": "Wi-Fi transceiver"
           },
           {
             "link": "Direct cable",
             "sub": "Bypasses plant network"
           },
           {
-            "node": "On-site host",
-            "sub": "AI analysis"
-          },
-          {
-            "link": "Ethernet",
+            "pic": "server",
+            "node": "Server",
             "sub": ""
           },
           {
-            "node": "Protocol gateway",
+            "link": "",
             "sub": ""
           },
           {
-            "link": "OPC UA / Modbus",
+            "node": "Wi-Fi client",
             "sub": ""
           },
           {
-            "node": "SCADA",
-            "sub": "Plant monitoring system"
+            "link": "Wi-Fi",
+            "sub": ""
+          },
+          {
+            "node": "Wi-Fi",
+            "sub": "Plant network"
           }
         ]
       },
       {
+        "tag": "LoRa",
         "label": "LoRa standard",
-        "note": "Uploads overall vibration and temperature; battery powered, no wiring; suited to full coverage",
+        "end_label": "Transmission module",
+        "end_value": "1 : 140",
         "steps": [
           {
+            "pic": "sensor-lora",
             "node": "D-SENG sensor transmitter",
-            "sub": "3-axis vibration + temperature"
+            "sub": "LoRa standard"
           },
           {
             "link": "LoRa 920–925 MHz",
             "sub": ""
           },
           {
-            "node": "LoRa gateway",
+            "node": "Gateway receiver / transmitter",
             "sub": ""
           },
           {
@@ -964,15 +971,8 @@
             "sub": "Bypasses plant network"
           },
           {
-            "node": "On-site host",
-            "sub": "AI analysis"
-          },
-          {
-            "link": "Ethernet",
-            "sub": ""
-          },
-          {
-            "node": "Protocol gateway",
+            "pic": "server",
+            "node": "Server",
             "sub": ""
           },
           {
@@ -986,7 +986,7 @@
         ]
       }
     ],
-    "arch_note": "Architecture shown for illustration only. Actual configuration is planned after a site survey and signal measurement.",
+    "arch_note": "Each fan carries 3 sensor transmitters. Architecture shown for illustration only. Actual configuration is planned after a site survey and signal measurement.",
     "monitoring_more": "About the AI monitoring system",
     "brands_title": "Partner and Distributed Brand Information",
     "brands_text": "The links below open the manufacturers' official websites; their latest versions take precedence."

@@ -22,25 +22,7 @@
   <div class="pf-ai__block pf-ai__arch">
     <h4>{{ dl.monitoring_title }}</h4>
     <p class="pf-ai__lead">{{ dl.monitoring_text }}</p>
-    <div class="arch" role="group" aria-label="{{ dl.arch_aria }}">
-      {%- for row in dl.arch_rows %}
-      <div class="arch__row">
-        <div class="arch__label">
-          <strong>{{ row.label }}</strong>
-          <span>{{ row.note }}</span>
-        </div>
-        <ol class="arch__chain">
-          {%- for st in row.steps %}
-          {%- if st.link %}
-          <li class="arch__link"><span>{{ st.link }}</span>{% if st.sub %}<small>{{ st.sub }}</small>{% endif %}</li>
-          {%- else %}
-          <li class="arch__node"><strong>{{ st.node }}</strong>{% if st.sub %}<small>{{ st.sub }}</small>{% endif %}</li>
-          {%- endif %}
-          {%- endfor %}
-        </ol>
-      </div>
-      {%- endfor %}
-    </div>
+    {% include "arch-path.njk" %}
     <p class="pf-ai__small">{{ dl.arch_note }}</p>
   </div>
 

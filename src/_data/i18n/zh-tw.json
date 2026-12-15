@@ -902,61 +902,68 @@
     "arch_aria": "智能監測系統架構圖：Wi-Fi 與 LoRa 兩種傳輸路徑",
     "arch_rows": [
       {
+        "tag": "Wi-Fi",
         "label": "Wi-Fi 高階型",
-        "note": "每次上傳完整頻譜與波形，適合關鍵風機",
+        "end_label": "傳輸模組",
+        "end_value": "1 : 120",
         "steps": [
           {
+            "pic": "sensor-wifi",
             "node": "智聖感測傳送器",
-            "sub": "三軸振動＋溫度"
+            "sub": "Wi-Fi 高階型"
           },
           {
             "link": "Wi-Fi 2.4 GHz",
             "sub": ""
           },
           {
-            "node": "專用基地台（AP）",
-            "sub": ""
+            "node": "基地台（AP）",
+            "sub": "Wi-Fi 收發"
           },
           {
             "link": "網路線直連",
             "sub": "不經廠內網路"
           },
           {
-            "node": "廠內主機",
-            "sub": "AI 判讀"
-          },
-          {
-            "link": "網路線",
+            "pic": "server",
+            "node": "伺服器",
             "sub": ""
           },
           {
-            "node": "協定轉換閘道",
+            "link": "",
             "sub": ""
           },
           {
-            "link": "OPC UA／Modbus",
+            "node": "Wi-Fi 用戶端",
             "sub": ""
           },
           {
-            "node": "SCADA",
-            "sub": "廠內監控系統"
+            "link": "Wi-Fi",
+            "sub": ""
+          },
+          {
+            "node": "Wi-Fi",
+            "sub": "廠內網路"
           }
         ]
       },
       {
+        "tag": "LoRa",
         "label": "LoRa 標準型",
-        "note": "上傳振動總值與溫度，電池供電免配線，適合全面涵蓋",
+        "end_label": "傳輸模組",
+        "end_value": "1 : 140",
         "steps": [
           {
+            "pic": "sensor-lora",
             "node": "智聖感測傳送器",
-            "sub": "三軸振動＋溫度"
+            "sub": "LoRa 標準型"
           },
           {
             "link": "LoRa 920–925 MHz",
             "sub": ""
           },
           {
-            "node": "LoRa 閘道",
+            "node": "閘道接收傳送處理器",
             "sub": ""
           },
           {
@@ -964,15 +971,8 @@
             "sub": "不經廠內網路"
           },
           {
-            "node": "廠內主機",
-            "sub": "AI 判讀"
-          },
-          {
-            "link": "網路線",
-            "sub": ""
-          },
-          {
-            "node": "協定轉換閘道",
+            "pic": "server",
+            "node": "伺服器",
             "sub": ""
           },
           {
@@ -986,7 +986,7 @@
         ]
       }
     ],
-    "arch_note": "架構僅為示意，實際配置依現場勘查與訊號量測規劃。",
+    "arch_note": "每台風機裝 3 顆感測傳送器。架構僅為示意，實際配置依現場勘查與訊號量測規劃。",
     "monitoring_more": "了解 AI 監測系統",
     "brands_title": "合作／代理品牌資料",
     "brands_text": "以下連結將開啟原廠官方網站，資料以原廠最新版本為準。"

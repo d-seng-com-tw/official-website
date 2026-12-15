@@ -188,16 +188,16 @@
 .pf-ai__cards strong { color: var(--pf-navy); }
 .pf-ai .am-sweetspot-red { color: #c0392b; }
 .pf-ai .am-sweetspot-green { color: #2f8f5b; }
-.pf-ai__arch .arch { margin-top: 20px; gap: 14px; }
-.pf-ai__arch .arch__row { grid-template-columns: 1fr; gap: 14px; padding: 18px 20px; border-color: var(--pf-line); border-radius: 12px; }
-.pf-ai__arch .arch__label strong { color: var(--pf-navy); font-size: 17px; }
-.pf-ai__arch .arch__label span { color: var(--pf-muted); }
-.pf-ai__arch .arch__node { border-color: var(--pf-navy); background: var(--pf-tint); }
-.pf-ai__arch .arch__node strong { color: var(--pf-navy); font-size: 14px; }
-.pf-ai__arch .arch__link { flex-basis: 96px; color: var(--pf-gold-ink); }
-.pf-ai__arch .arch__link::after { background: var(--pf-gold); }
-@media (min-width: 761px) { .pf-ai__arch .arch__link::before { border-left-color: var(--pf-gold); } }
-@media (max-width: 760px) { .pf-ai__arch .arch__link::before { border-top-color: var(--pf-gold); } }
+.pf-ai__arch .arch-path { margin-top: 20px; }
+.pf-ai__arch .arch-path__row { border-color: var(--pf-line); border-radius: 12px; }
+.pf-ai__arch .arch-path__tag, .pf-ai__arch .arch-path__end { color: var(--pf-navy); }
+.pf-ai__arch .arch-path__box { border-color: var(--pf-navy); }
+.pf-ai__arch .arch-path__box strong, .pf-ai__arch .arch-path__pic strong { color: var(--pf-navy); }
+.pf-ai__arch .arch-path__box small, .pf-ai__arch .arch-path__pic small, .pf-ai__arch .arch-path__arrow small { color: var(--pf-muted); }
+.pf-ai__arch .arch-path__arrow { color: var(--pf-gold-ink); }
+.pf-ai__arch .arch-path__arrow::after { background: var(--pf-gold); }
+@media screen and (min-width: 981px), print { .pf-ai__arch .arch-path__arrow::before { border-left-color: var(--pf-gold); } }
+@media screen and (max-width: 980px) { .pf-ai__arch .arch-path__arrow::before { border-top-color: var(--pf-gold); } }
 .pf-ai__small { margin-top: 12px; font-size: 13px; color: var(--pf-muted); }
 .pf-ai__pred { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: clamp(24px, 3vw, 48px); align-items: center; }
 .pf-ai__checks { display: grid; gap: 8px; margin-top: 16px; }
@@ -405,20 +405,20 @@
   .pf-ai__table td { padding: 1.8mm 3mm; }
   .pf-ai__split { grid-template-columns: 1fr 1.3fr; gap: 6mm; }
   .pf-ai__pred { grid-template-columns: 1fr 1.3fr; gap: 6mm; }
-  .pf-ai__arch .arch { margin-top: 3mm; gap: 2.5mm; }
-  .pf-ai__arch .arch__row { padding: 2.5mm 3mm; gap: 2mm; border-radius: 2mm; break-inside: avoid; }
-  .pf-ai__arch .arch__label strong { font-size: 10pt; }
-  .pf-ai__arch .arch__label span { font-size: 8pt; }
-  .pf-ai__arch .arch__node { padding: 1.5mm 1mm; border-width: 1px; border-radius: 1.5mm; }
-  .pf-ai__arch .arch__node strong { font-size: 8pt; }
-  .pf-ai__arch .arch__node small { font-size: 6.5pt; margin-top: .5mm; }
-  .pf-ai__arch .arch__link { flex-basis: 16mm; font-size: 6.5pt; padding: 0 1mm 2.5mm; }
+  .pf-ai__arch .arch-path { margin-top: 3mm; gap: 2mm; }
+  .pf-ai__arch .arch-path__row { grid-template-columns: 10mm minmax(0, 1fr) 15mm; gap: 2mm; padding: 2.5mm 3mm; border-radius: 2mm; break-inside: avoid; }
+  .pf-ai__arch .arch-path__tag { font-size: 9pt; }
+  .pf-ai__arch .arch-path__pic { width: 15mm; }
+  .pf-ai__arch .arch-path__pic img { height: 9mm; margin-bottom: 1mm; }
+  .pf-ai__arch .arch-path__box { padding: 1.2mm 1.5mm; border-width: 1px; border-radius: 1.2mm; }
+  .pf-ai__arch .arch-path__box strong, .pf-ai__arch .arch-path__pic strong { font-size: 7pt; }
+  .pf-ai__arch .arch-path__box small, .pf-ai__arch .arch-path__pic small { font-size: 6pt; margin-top: .4mm; }
+  .pf-ai__arch .arch-path__arrow { flex: 1 1 8mm; min-width: 8mm; font-size: 6pt; padding: 0 .5mm 2.5mm; }
+  .pf-ai__arch .arch-path__arrow::after { left: .5mm; right: .5mm; bottom: 1mm; height: 1.2px; }
+  .pf-ai__arch .arch-path__arrow::before { right: 0; border-width: 2.5px 0 2.5px 4px; }
+  .pf-ai__arch .arch-path__end { font-size: 6.5pt; }
+  .pf-ai__arch .arch-path__end b { font-size: 8pt; }
   .pf-ai__small { font-size: 7.5pt; margin-top: 2mm; }
-  .pf-ai__arch .arch__chain { flex-direction: row; align-items: center; }
-  .pf-ai__arch .arch__node { flex: 1 1 0; }
-  .pf-ai__arch .arch__link { flex: 0 0 16mm; text-align: center; }
-  .pf-ai__arch .arch__link::after { left: 1mm; right: 1mm; top: auto; bottom: 1mm; width: auto; height: 1.5px; }
-  .pf-ai__arch .arch__link::before { left: auto; right: .5mm; bottom: 0; border: 3px solid transparent; border-left: 5px solid var(--pf-gold); border-right: 0; }
   .pf-ai__checks { gap: 1.5mm; margin-top: 3mm; }
   .pf-ai__checks li, .pf-ai__read { font-size: 8.8pt; line-height: 1.5; }
   .pf-ai__read-title { font-size: 9.5pt; margin-top: 3mm; }

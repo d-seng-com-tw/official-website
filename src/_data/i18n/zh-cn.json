@@ -902,61 +902,68 @@
     "arch_aria": "智能监测系统架构图：Wi-Fi 与 LoRa 两种传输路径",
     "arch_rows": [
       {
+        "tag": "Wi-Fi",
         "label": "Wi-Fi 高阶型",
-        "note": "每次上传完整频谱与波形，适合关键风机",
+        "end_label": "传输模块",
+        "end_value": "1 : 120",
         "steps": [
           {
+            "pic": "sensor-wifi",
             "node": "智圣感测传送器",
-            "sub": "三轴振动＋温度"
+            "sub": "Wi-Fi 高阶型"
           },
           {
             "link": "Wi-Fi 2.4 GHz",
             "sub": ""
           },
           {
-            "node": "专用基站（AP）",
-            "sub": ""
+            "node": "基站（AP）",
+            "sub": "Wi-Fi 收发"
           },
           {
             "link": "网线直连",
             "sub": "不经厂内网络"
           },
           {
-            "node": "厂内主机",
-            "sub": "AI 判读"
-          },
-          {
-            "link": "网线",
+            "pic": "server",
+            "node": "服务器",
             "sub": ""
           },
           {
-            "node": "协议转换网关",
+            "link": "",
             "sub": ""
           },
           {
-            "link": "OPC UA／Modbus",
+            "node": "Wi-Fi 客户端",
             "sub": ""
           },
           {
-            "node": "SCADA",
-            "sub": "厂内监控系统"
+            "link": "Wi-Fi",
+            "sub": ""
+          },
+          {
+            "node": "Wi-Fi",
+            "sub": "厂内网络"
           }
         ]
       },
       {
+        "tag": "LoRa",
         "label": "LoRa 标准型",
-        "note": "上传振动总值与温度，电池供电免布线，适合全面覆盖",
+        "end_label": "传输模块",
+        "end_value": "1 : 140",
         "steps": [
           {
+            "pic": "sensor-lora",
             "node": "智圣感测传送器",
-            "sub": "三轴振动＋温度"
+            "sub": "LoRa 标准型"
           },
           {
             "link": "LoRa 920–925 MHz",
             "sub": ""
           },
           {
-            "node": "LoRa 网关",
+            "node": "网关接收传送处理器",
             "sub": ""
           },
           {
@@ -964,15 +971,8 @@
             "sub": "不经厂内网络"
           },
           {
-            "node": "厂内主机",
-            "sub": "AI 判读"
-          },
-          {
-            "link": "网线",
-            "sub": ""
-          },
-          {
-            "node": "协议转换网关",
+            "pic": "server",
+            "node": "服务器",
             "sub": ""
           },
           {
@@ -986,7 +986,7 @@
         ]
       }
     ],
-    "arch_note": "架构仅为示意，实际配置依现场勘查与信号测量规划。",
+    "arch_note": "每台风机装 3 颗感测传送器。架构仅为示意，实际配置依现场勘查与信号测量规划。",
     "monitoring_more": "了解 AI 监测系统",
     "brands_title": "合作／代理品牌资料",
     "brands_text": "以下链接将打开原厂官方网站，资料以原厂最新版本为准。"

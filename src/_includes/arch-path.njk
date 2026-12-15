@@ -1,0 +1,20 @@
+{#- Monitoring system architecture, drawn from downloads.arch_rows. Expects `dl` (the downloads strings). Used on the downloads page and the profile. -#}
+<div class="arch-path" role="group" aria-label="{{ dl.arch_aria }}">
+  {%- for row in dl.arch_rows %}
+  <div class="arch-path__row">
+    <p class="arch-path__tag">{{ row.tag }}</p>
+    <ol class="arch-path__seq">
+      {%- for st in row.steps %}
+      {%- if st.pic %}
+      <li class="arch-path__pic"><img src="/assets/monitoring/{{ st.pic }}.{{ 'png' if st.pic == 'sensor-lora' else 'jpg' }}" alt="" loading="lazy" decoding="async"><strong>{{ st.node }}</strong>{% if st.sub %}<small>{{ st.sub }}</small>{% endif %}</li>
+      {%- elif st.node %}
+      <li class="arch-path__box"><strong>{{ st.node }}</strong>{% if st.sub %}<small>{{ st.sub }}</small>{% endif %}</li>
+      {%- else %}
+      <li class="arch-path__arrow"><span>{% if st.link %}{{ st.link }}{% else %}&nbsp;{% endif %}</span>{% if st.sub %}<small>{{ st.sub }}</small>{% endif %}</li>
+      {%- endif %}
+      {%- endfor %}
+    </ol>
+    <p class="arch-path__end">{{ row.end_label }}<b>{{ row.end_value }}</b></p>
+  </div>
+  {%- endfor %}
+</div>
