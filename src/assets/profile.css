@@ -410,7 +410,7 @@
   .pf-ai__arch .arch-path__tag { font-size: 9pt; }
   .pf-ai__arch .arch-path__pic { width: 15mm; }
   .pf-ai__arch .arch-path__pic img { height: 9mm; margin-bottom: 1mm; }
-  .pf-ai__arch .arch-path__box { padding: 1.2mm 1.5mm; border-width: 1px; border-radius: 1.2mm; }
+  .pf-ai__arch .arch-path__box { max-width: 22mm; padding: 1.2mm 1.5mm; border-width: 1px; border-radius: 1.2mm; }
   .pf-ai__arch .arch-path__box strong, .pf-ai__arch .arch-path__pic strong { font-size: 7pt; }
   .pf-ai__arch .arch-path__box small, .pf-ai__arch .arch-path__pic small { font-size: 6pt; margin-top: .4mm; }
   .pf-ai__arch .arch-path__arrow { flex: 1 1 8mm; min-width: 8mm; font-size: 6pt; padding: 0 .5mm 2.5mm; }
