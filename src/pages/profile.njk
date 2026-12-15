@@ -172,6 +172,7 @@ page_path: profile/
         <header class="pf-biz__head">
           <span class="pf-biz__no">{{ "0" + loop.index }}</span>
           <h3><a href="{{ lang.prefix }}business/{{ slug }}/">{{ item.title }}</a></h3>
+          <a class="pf-back" href="#pf-business"><span aria-hidden="true">👆</span>{{ p.back_to_business }}</a>
           <p class="pf-biz__summary">{{ item.summary }}</p>
         </header>
         {%- set is_ai = item.id == "ai_monitoring" %}
