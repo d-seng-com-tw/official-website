@@ -886,7 +886,7 @@
   },
   "downloads": {
     "title": "Downloads",
-    "description": "View the D-SENG Technology company profile and the smart monitoring system architecture, plus links to product information from our partner and distributed brands.",
+    "description": "View the D-SENG Technology company profile and find links to product information from our partner and distributed brands.",
     "lead": "The company profile can be viewed online or printed directly. For the latest catalogs from our partner and distributed brands, please visit the manufacturers' websites.",
     "company_title": "Company Information",
     "files": [
@@ -995,7 +995,6 @@
       }
     ],
     "arch_note": "Each fan carries 3 sensor transmitters. Architecture shown for illustration only. Actual configuration is planned after a site survey and signal measurement.",
-    "monitoring_more": "About the AI monitoring system",
     "brands_title": "Partner and Distributed Brand Information",
     "brands_text": "The links below open the manufacturers' official websites; their latest versions take precedence."
   },
