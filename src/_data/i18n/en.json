@@ -972,22 +972,6 @@
     ],
     "arch_note": "Architecture shown for illustration only. Actual configuration is planned after a site survey and signal measurement.",
     "monitoring_more": "About the AI monitoring system",
-    "ai_title": "AI Prediction",
-    "ai_text": "Using each fan's vibration and temperature data, the system estimates the probability of common faults, so facility staff know where to look first.",
-    "ai_points": [
-      "Covers 16 fault types, including bearings, impeller, coupling, looseness and electrical issues",
-      "View alongside spectrum, expert diagnosis and trend analysis on one platform",
-      "Maintenance records feed back into the system for more accurate analysis next time"
-    ],
-    "ai_read_title": "How to read this screen",
-    "ai_read": [
-      "Each row is a common fault. The percentage on the right is the system's estimated probability, and a longer bar means more likely.",
-      "Each fault is estimated on its own, so the percentages do not add up to 100%.",
-      "In this example, bearing abnormality (18%), electrical issues (17%) and coupling angular misalignment (16%) are highest, so bearings, electrical and coupling alignment are checked first.",
-      "The probabilities set the order of inspection. Actual conditions are confirmed by on-site testing and expert diagnosis."
-    ],
-    "ai_img_alt": "AI fault probability screen: fan fault analysis listing the probability of each fault type",
-    "ai_caption": "AI fault probability prediction screen (illustrative)",
     "brands_title": "Partner and Distributed Brand Information",
     "brands_text": "The links below open the manufacturers' official websites; their latest versions take precedence."
   },
@@ -1005,6 +989,24 @@
       "contact": "Contact Us"
     },
     "back_to_business": "Back to Business",
+    "ai_pred": {
+      "title": "AI Prediction",
+      "text": "Using each fan's vibration and temperature data, the system estimates the probability of common faults, so facility staff know where to look first.",
+      "points": [
+        "Covers 16 fault types, including bearings, impeller, coupling, looseness and electrical issues",
+        "View alongside spectrum, expert diagnosis and trend analysis on one platform",
+        "Maintenance records feed back into the system for more accurate analysis next time"
+      ],
+      "read_title": "How to read this screen",
+      "read": [
+        "Each row is a common fault. The percentage on the right is the system's estimated probability, and a longer bar means more likely.",
+        "Each fault is estimated on its own, so the percentages do not add up to 100%.",
+        "In this example, bearing abnormality (18%), electrical issues (17%) and coupling angular misalignment (16%) are highest, so bearings, electrical and coupling alignment are checked first.",
+        "The probabilities set the order of inspection. Actual conditions are confirmed by on-site testing and expert diagnosis."
+      ],
+      "img_alt": "AI fault probability screen: fan fault analysis listing the probability of each fault type",
+      "caption": "AI fault probability prediction screen (illustrative)"
+    },
     "business_lead": "Six business areas covering air compressor and fan maintenance, AI early warning and monitoring, compressed air systems, smart vision robotic arms, semiconductor materials and engineering, and monitoring engineering.",
     "contact_lead": "If you have equipment or project needs, please get in touch and one of our specialists will walk you through the details.",
     "web_note": "For the latest version, visit"

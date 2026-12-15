@@ -518,26 +518,6 @@ a { color: inherit; }
   .arch__link::before { left: 7px; right: auto; bottom: 0; border: 5px solid transparent; border-top: 8px solid var(--blue); border-bottom: 0; }
 }
 
-/* Downloads: AI prediction */
-.ai-pred { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 48px; align-items: center; }
-.ai-pred__points { margin-top: 24px; display: grid; gap: 10px; }
-.ai-pred__points li { position: relative; padding-left: 26px; }
-.ai-pred__points li::before { content: "✓"; position: absolute; left: 0; color: var(--blue); font-weight: 700; }
-.ai-pred__read-title { margin-top: 32px; font-size: 18px; color: var(--navy); }
-.ai-pred__read { margin-top: 12px; padding: 16px 20px 16px 40px; border-left: 4px solid var(--orange); background: var(--tint); border-radius: 0 8px 8px 0; display: grid; gap: 8px; font-size: 15px; line-height: 1.7; color: var(--ink); }
-.ai-pred__shot { margin: 0; }
-.ai-pred__shot img {
-  width: 100%;
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  box-shadow: 0 12px 32px rgb(15 44 74 / 0.12);
-  background: #fff;
-}
-.ai-pred__shot figcaption { margin-top: 12px; color: var(--muted); font-size: 14px; }
-@media (max-width: 960px) {
-  .ai-pred { grid-template-columns: 1fr; gap: 32px; }
-}
-
 /* Business item: track record table (air compressor) */
 .record { border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: #fff; box-shadow: 0 12px 32px rgb(15 44 74 / 0.08); }
 .record__head { background: var(--navy); color: #fff; text-align: center; }
