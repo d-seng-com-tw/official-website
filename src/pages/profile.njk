@@ -222,6 +222,12 @@ page_path: profile/
           {%- endfor %}
         </div>
         {%- endif %}
+        {%- if item.record %}
+        {%- set rec = item.record %}
+        <div class="pf-record">
+          {% include "record-table.njk" %}
+        </div>
+        {%- endif %}
       </div>
     </article>
     {%- endfor %}

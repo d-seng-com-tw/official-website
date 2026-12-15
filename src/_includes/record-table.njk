@@ -1,0 +1,27 @@
+{#- Air compressor track record table. Expects `rec` (an i18n record object). -#}
+<div class="record">
+  <div class="record__head">
+    <h2 id="record-title">{{ rec.title }}</h2>
+    <p lang="en">{{ rec.subtitle }}</p>
+  </div>
+  <div class="record__scroll">
+    <table class="record__table" aria-labelledby="record-title" aria-describedby="record-desc">
+      <caption id="record-desc" class="visually-hidden">{{ rec.aria }}</caption>
+      <colgroup><col class="record__col-name"><col class="record__col-qty"><col class="record__col-unit"></colgroup>
+      <thead>
+        <tr><th scope="col">{{ rec.col_customer }}</th><th scope="col">{{ rec.col_qty }}</th><th scope="col">{{ rec.col_unit }}</th></tr>
+      </thead>
+      <tbody>
+        {%- for r in rec.rows %}
+        <tr><th scope="row">{{ r.name }}</th><td class="record__qty">{{ r.qty }}</td><td>{{ rec.unit }}</td></tr>
+        {%- endfor %}
+      </tbody>
+      <tbody class="record__others">
+        <tr><td colspan="3"><strong>{{ rec.others_label }}</strong><span>{{ rec.others }}</span></td></tr>
+      </tbody>
+      <tfoot>
+        <tr><th scope="row">{{ rec.total_label }}</th><td class="record__qty">{{ rec.total }}</td><td>{{ rec.unit }}</td></tr>
+      </tfoot>
+    </table>
+  </div>
+</div>
