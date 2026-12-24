@@ -415,7 +415,7 @@
             "list": [
               "Evaluate compressor combinations based on air demand and pressure requirements",
               "Fixed-speed units carry the base load; VSD units handle load fluctuations",
-              "Desiccant dryers with pressure dew points down to -40°C",
+              "Desiccant dryers with pressure dew points down to -80°C",
               "Heat-of-compression dryers that recover compression heat",
               "Refrigerated dryers, line filters, and zero-loss drains",
               "Optional air receivers and heat recovery systems"
